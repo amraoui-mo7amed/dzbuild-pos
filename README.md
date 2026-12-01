@@ -20,6 +20,453 @@ subscription.
 
 ## What you can do
 
+### Complete software function inventory
+
+The sections below describe the implemented application surfaces. Availability may depend on
+the signed-in user's permissions or the enabled activity module.
+
+#### Setup and shop identity
+
+- Run a first-launch wizard in Arabic, French or English.
+- Enter the shop name, phone number and wilaya.
+- Choose one of 25 shop activities.
+- Choose the reel or IFU tax regime.
+- Choose whether catalogue prices are entered HT or TTC.
+- Create the first owner, PIN and local till terminal in one setup transaction.
+- Allow the owner to defer account details and remain signed in under the
+  setup flow.
+- Edit the shop identity, fiscal identifiers and activity later.
+- Store and change the shop logo.
+- Configure the header, footer, terms, warranty text and bilingual layout.
+- Configure whether a document shows delivery prices or a stamp box.
+- Configure a receipt, invoice or document accent and A4/A5 paper.
+- Configure the shop's fiscal nature and auto-entrepreneur card details.
+
+#### Point of sale
+
+- Open a direct sale screen or the restaurant floor.
+- Search and add products, variants, services and composite products.
+- Add weighed products and items identified by a PLU.
+- Learn a barcode from a scanner and use keyboard-wedge scanners.
+- Open a customer picker, attach a customer and apply customer prices.
+- Preview taxes, discounts, stamp duty, points and payments before saving.
+- Save a sale as one atomic transaction with journal, stock and cash entries.
+- Hold, list, recall and discard a ticket.
+- Record till events for supervised or audited sale flows.
+- Return an entire sale or selected lines.
+- Exchange items and add the replacement lines to the same return workflow.
+- Preview return quantities and return reasons before validation.
+- Reprint sale tickets and print the thermal receipt as a page or roll.
+
+#### Product catalogue
+
+- Create, edit, duplicate, archive, restore and search products.
+- Manage Arabic, French and English names and optional references.
+- Support stocked items, variant parents, variants, composite kits and non-stock services.
+- Manage categories, units and tax rates.
+- Assign selling prices, cost prices and minimum stock levels.
+- Configure weighted products, PLU codes and till availability.
+- Maintain several barcodes per product with barcode pack quantities.
+- Assign multiple price levels and choose a default price level.
+- Create variant grids and bulk-generate variant combinations.
+- Edit or reprice many products in a previewed bulk operation.
+- Add product images, pick an image from the PC, clear it or import an image batch.
+- Maintain product break/ration templates used by vertical workflows.
+- Generate the next EAN-13 code or product reference.
+- Search products by code and maintain the complete product catalogue grid.
+- Configure stock tracking and whether each product permits negative stock.
+- View CMUP cost history for goods receipts and related stock movements.
+
+#### Pricing and promotions
+
+- Maintain fixed and active price levels.
+- Preview a margin or price change before applying it.
+- Show a pricing help tool for the selling-cost margin.
+- Create, update, archive and list promotions.
+- Use promotion presets and declaration/export tools.
+- Apply promotions to compatible products or scopes according to the promotion rules.
+
+#### Stock and warehouse operations
+
+- Maintain several storage locations.
+- View stock levels and movement history.
+- Adjust stock with a reason such as correction, damage, loss, theft, expiry or own use.
+- Rebuild stock levels from the ledger.
+- Set minimum stock alerts.
+- Receive, review and correct stock counts.
+- Run regular or blind counts, by location or category.
+- Scan items while counting and enter counted quantities or lot quantities.
+- Start, continue, close or cancel a count.
+- Import count data from a collector.
+- Record lot quantities, expiry dates and FEFO-style expiry inspection.
+- Register, search and link serial numbers or IMEI values.
+- List serials that are available for sale or already linked.
+- Transfer goods between locations and inspect transfer records.
+- Run batch stock adjustments.
+- Review low-stock items, expiry warnings and stock valuation.
+
+#### Lots, expiry and devices
+
+- Maintain lot records for each product.
+- Inspect lot availability and expiry status.
+- Track which lot was used by a movement or document.
+- Use scan-based count lines for lot-controlled stock.
+- Configure serial/IMEI tracking on supported products.
+
+#### Customers
+
+- Search, create, quick-create, edit and archive customers.
+- Restore archived customers and block or unblock them.
+- Find a customer by phone number or list customer documents.
+- Store customer identity and customer-specific print language.
+- Keep individual customers, companies and service customers in the customer directory.
+- Open a detailed customer ledger and credit statements.
+
+#### Customer credit and receivables
+
+- Preview a credit sale before it is taken.
+- Set an opening credit balance.
+- Collect a credit payment.
+- Print a credit receipt and the customer's statement.
+- Export a statement to PDF.
+- Adjust credit balances and view every credit ledger entry.
+- List open credit items and overdue receivables.
+- Run credit ageing and rebuild account balances.
+- Verify stored credit receipts and their integrity.
+
+#### Suppliers and purchasing
+
+- Search, create, edit, archive and restore suppliers.
+- Set supplier opening balances and adjustments.
+- Record supplier payments and inspect payable entries.
+- View supplier statements, ageing and total payables.
+- Create draft purchase orders and mark them sent.
+- Validate or cancel purchase orders.
+- Partial-receive a purchase order against its open lines.
+- Record goods receipts and supplier invoices.
+- Record supplier returns.
+- Track order status: draft, sent, partial, received or cancelled.
+- View remaining quantities and cost history.
+- Separate suppliers' own invoice references from internal document numbers.
+
+#### Commercial documents
+
+- Create, preview, save, search and validate drafts.
+- Cancel a draft or turn a draft cart into a sale-oriented document.
+- Convert a quote or proforma into a later commercial document.
+- Create invoices from delivery notes or from till tickets.
+- Link a document to its original sale.
+- Offer a document cart and choose document lines.
+- Preview which invoices or credit items are creditable.
+- Create goods or financial credit notes against an earlier document.
+- Maintain numbered tickets, invoices, proformas, quotes, delivery notes,
+  credit notes, return notes, customer orders, purchase orders, goods
+  receipts, supplier invoices and stock transfers.
+- Use gap-free numbering for each applicable document type and fiscal year.
+- Reprint documents and inspect hash-chain verification.
+- View the document archive and document links.
+- Configure mandatory legal mentions and tax wording.
+- Print or export Arabic, French and English document layouts.
+- Prevent alteration of validated documents and route corrections through
+  returns or credit notes.
+- Print warranties and export warranty documents.
+- Run an Arabic-printing consumer-information guard.
+
+#### Cash and shifts
+
+- Open a cash session with an opening float.
+- Record the cashier's paid-in, paid-out and safe-drop movements.
+- Record till expenses by category.
+- Reverse an expense and list expense totals.
+- View the current cash session and its movements.
+- Print X reports without closing the shift.
+- Close a session with counted cash and a variance calculation.
+- Run a close flow for an offline register.
+- Generate, store and print Z reports.
+- List cash sessions and verify closure records.
+- Review cash by movement kind or payment method.
+- Keep opening float, sales, refunds, expenses, credit collections and
+  closing totals in the cash ledger.
+
+#### Reports and fiscal views
+
+- Open a dashboard and a permission-filtered report catalogue.
+- Run dated or as-of reports for the selected period.
+- Export all supported report outputs to XLSX or CSV.
+- Sales reports: summary, products, categories, customers, cashiers,
+  payment methods, period comparison, top products, discounts, returns,
+  and detailed sales lines.
+- Profit reports: period, product, category and profit-and-loss.
+- Stock reports: slow movers, loss prevention, levels, valuation,
+  low stock, expiry, movements and count variance.
+- Purchasing reports: suppliers, products and supplier balances.
+- Customer reports: balances, ageing and credit activity.
+- Cash reports: sessions, movements, daily totals by method and expenses.
+- Fiscal reports: promotion declarations, VAT by rate, deductible VAT,
+  stamp duty, G50, IFU turnover, G9 suppliers and annual customers.
+- Legal registers: sales register and purchases register.
+- Export and verify the fiscal archive and its SHA-256 manifest.
+- Pharmacy, restaurant, butcher, flexy, repair, delivery, loyalty,
+  jewellery, staff and personal-data reports appear when their module or
+  permission applies.
+
+#### Audit and integrity
+
+- View the complete audit journal in permission-filtered pages.
+- Inspect the before-and-after history of a product or configuration.
+- Verify the audit hash chain.
+- Verify document and cash-closure hash chains.
+- Trace purchases, stock movements and fiscal changes to the responsible actor.
+- Redact sensitive information for users who do not hold the required view
+  permission.
+- Export the data archive with a table-of-contents summary and SHA-256
+  manifest.
+- Verify an existing archive directory or package before relying on it.
+
+#### Imports and exports
+
+- Open CSV, XLS, XLSX or ODS files.
+- Preview a file before changing the database.
+- Map source columns and run a dry import.
+- Apply an import and generate an error report.
+- Download an import template.
+- List import jobs and undo or discard eligible jobs.
+- Import products, customers, suppliers and stock using the import wizard.
+- Export reports and lists to XLSX or CSV.
+- Export customer statements and fiscal documents to PDF.
+- Export the complete shop database or a complete backup file.
+- Import a backup during setup or recovery.
+
+#### Printing and labels
+
+- Test and retry a printer.
+- Open a connected cash drawer.
+- Inspect printer status and run hardware diagnostics.
+- Send RAW/ESC/POS output to Windows spooler, USB, TCP or COM.
+- Render Arabic receipts as 1-bit raster where required.
+- Print or save A4 and A5 documents as PDF.
+- Print thermal receipts and document copies.
+- Maintain label templates.
+- Build, preview and print labels for selected products.
+- Print weighed labels and label sheets.
+- Export a label sheet to PDF.
+- List stale labels and dismiss them.
+- Configure TSPL and ZPL label-printer settings.
+
+### Restaurant and kitchen
+
+- Choose dining mode and manage dining rooms and tables.
+- Open a table or counter ticket.
+- Configure table shape and seating details.
+- List the dining board and counter queue.
+- Add, quantity-change, remove, edit and send ticket lines.
+- Set waiter, customer and dining details.
+- Transfer or merge tickets.
+- Void a line or ticket with a void reason.
+- Compensate a line with a reason.
+- Preview a prebill and split a bill.
+- Pay a restaurant ticket and print or reprint kitchen output.
+- Configure kitchen stations and daily menu items.
+- Maintain modifier groups and product-specific modifiers.
+- Send lines to the kitchen and reprint kitchen tickets.
+- Report restaurant sales by table or dining mode.
+
+#### Pharmacy
+
+- Attach pharmacy fields to products.
+- Find equivalents and expiry-related product warnings.
+- Check and apply Chifa/dispensing rules.
+- Maintain the Chifa list for the shop.
+- Record controlled-medicine register entries.
+
+#### Butcher and production
+
+- Maintain yield templates.
+- Preview an estimated carcass cut or yield.
+- Create and list yield runs.
+- Record waste by quantity and reason.
+- Review waste for a day or reporting period.
+
+#### Flexy and mobile top-ups
+
+- Maintain flexy operators and balances.
+- Sell or purchase flexy lines.
+- Record float purchases and operator commissions.
+- View flexy ledger entries and flexy sales reports.
+
+#### Deposits and repairs
+
+- Quote, take or refund a deposit.
+- List deposits by customer or status.
+- Manage repair service tickets from intake to pickup.
+- Create a ticket with a reference, customer and described fault.
+- Display and filter the repair board.
+- Change ticket status and assign a technician.
+- Add or change parts and service lines.
+- Produce a ready-for-pickup message.
+- Complete pickup and handle uncollected-ticket follow-up.
+
+#### Customer orders and appointments
+
+- Create customer orders and track their status.
+- Fulfil an order from a cart or take a payment.
+- Mark an order ready, fulfilled or delivered.
+- Close an order or keep a deposit.
+- View a day's or month's appointments.
+- Book and update appointments.
+- Set an appointment status.
+
+#### Wholesale and delivery rounds
+
+- Configure wholesale prices and minimum-order rules.
+- Create wholesaler packs.
+- Create delivery rounds and add ordered stops.
+- Start a round and report stop delivery or collection.
+- Preview and close a round.
+- Print route sheets and route labels.
+- Create and load or unload a van sale.
+
+#### Instalment sales
+
+- Quote an instalment contract.
+- Sign a contract and print or review it.
+- Maintain a contract's guarantees and guarantee details.
+- Collect scheduled payments.
+- List contracts and their instalments.
+- Identify overdue instalments and generate reminders.
+- Produce reminder text and note each reminder sent.
+
+#### Loyalty and vouchers
+
+- Enrol or block a customer in a loyalty account.
+- Look up a loyalty card and view points and account history.
+- Redeem points and make loyalty adjustments.
+- Sell gift or exchange vouchers.
+- Quote voucher value for a sale.
+- Look up or list vouchers and reprint a voucher.
+- Apply voucher credit, gift cards or store credit in an eligible sale.
+
+#### Jewellery
+
+- Store piece-level jewellery details.
+- Configure metal types and fineness.
+- Maintain precious-metal price boards and price history.
+- Recalculate or reprice jewellery.
+- Create entries for the jeweller register.
+- Produce the jeweller and jewellery-sales reports.
+
+#### Staff
+
+- Create employee profiles and employment information.
+- Record staff advances, repayments and salary deductions.
+- View staff ledger entries and shift history.
+- Report employee commissions and advance balances.
+
+#### Zakat
+
+- Enter the shop's nisab and calculation inputs.
+- Preview a Zakat statement.
+- Save a calculation and list historical calculations.
+- Print or review the Zakat statement.
+
+#### Roles and users
+
+- Create, update, deactivate and duplicate users.
+- Set or change PIN codes.
+- List available roles and create custom roles.
+- Clone a role and assign or remove permissions.
+- Duplicate a complete role/user template.
+- Manage role-to-feature permissions with server-side command checks.
+- Apply inactivity locking and session logout.
+- Perform a manager override for a protected action.
+
+#### Privacy and personal data
+
+- Record or update customer consents and consent channels.
+- Export a customer's personal data for an access request.
+- Anonymise customer data while retaining necessary business records.
+- Configure DPO details and contact information.
+- View and export the personal-data processing register.
+- Report personal-data access, exports and anonymisation events.
+
+#### Licences
+
+- View the current licence status.
+- Activate an offline licence.
+- Import a licence file.
+- Remove a licence.
+- Run the licence check locally without a network requirement.
+- Keep the free edition with licence enforcement disabled through configuration.
+
+#### Supermarket and department controls
+
+- Apply a general-grocery or retail activity template.
+- Configure department keys.
+- Set and review regulated-product prices.
+- Seed the applicable regulated staples.
+- Match an item to a signed regulatory data pack.
+
+#### LAN, network and data synchronization
+
+- Run in standalone, host or till mode.
+- Discover a host over mDNS or a local broadcast.
+- Search for a host by address and join it with pairing.
+- Create, display and cancel a pairing code.
+- Pair a till with a token and optional pinned TLS.
+- List, revoke and promote tills.
+- Become the host or return to standalone mode.
+- Restart the LAN service and review network/firewall status.
+- Synchronize master data and pending transactions manually or automatically.
+- Retry rejected transactions and inspect pending entries.
+- Keep a local outbox and send idempotent transactions after reconnecting.
+- Continue sales when the host or LAN is unavailable.
+- Confirm a till closure with the host.
+- Verify journals across linked tills.
+- Export or forward host-only reports from a till to the main PC.
+- Acknowledge and dismiss LAN notices.
+
+#### Recovery and backup administration
+
+- Open the backup status and list available backups.
+- Create a manual backup and mirror it to a second location.
+- Choose, clear or inspect a backup mirror.
+- Detect removable backup drives.
+- Copy a backup to a USB drive.
+- Inspect and verify a backup before restoring it.
+- Start a guided restore with database integrity checks.
+- List recovery points and inspect their contents.
+- Rejoin or promote a till after recovery.
+- Start a fresh database from setup when explicit confirmation is given.
+- Export or import the complete shop database.
+- Check the database file's integrity.
+- Back up automatically before migrations and updates.
+
+#### Updates and diagnostics
+
+- Check update status and available channels.
+- Download an update and install it only under the allowed close-state rules.
+- Download updates from a host and verify every package signature.
+- Roll back or refuse an update according to the update policy.
+- View app, OS, WebView2 and database diagnostic information.
+- Export a diagnostic ZIP for support.
+- Set log verbosity and read recent crash or startup information.
+- Open support contact channels or support links.
+- Run demo mode, enter or leave it and erase demo data.
+
+#### Display and accessory settings
+
+- Configure receipt, invoice and document paper/accent settings.
+- Customize the till key map.
+- Configure screen text size, theme and display options.
+- Detect and choose connected monitors.
+- Open, preview and close the branded customer display.
+- Configure a VFD pole display and test a display frame.
+- Show the current sale frame on pole/customer displays.
+- Configure, detect and test a serial scale.
+- Tare, clear tare or zero the scale.
+- Read a stable weight and switch scale protocols/speeds.
+- Configure scale items and export PLU data.
+
 ### Sell at the till
 
 - Search products by name or scan a barcode.
@@ -236,6 +683,22 @@ language.
 Document wording, amounts in letters, receipt messages and legal mentions can be rendered in the
 three languages. Arabic and Latin product names are searchable together, and western or
 Arabic-Indic digits can be configured where supported.
+
+## Security and control
+
+- PIN-protected sign-in and Argon2 password hashing.
+- PIN lockout and manager override for protected operations.
+- Eight built-in roles: owner, manager, cashier, storekeeper, waiter,
+  technician, accountant and employee.
+- Custom roles with trilingual names and grouped permissions.
+- Server-side revalidation of every Tauri command, even if a UI route is hidden.
+- System, user and terminal actors attached to audited writes.
+- Tamper-evident document numbers and hash-chained audit records.
+- Personal-data consent records and anonymisation workflows.
+- Optional encrypted backups and Windows credential/DPAPI-backed secrets.
+- HTTPS/TLS pairing and per-till pairing credentials on the LAN.
+- Signed regulatory data packs and mandatory signature verification for updates.
+- Controlled demo mode that keeps a clearly separated sample database.
 
 ## What it does not do
 
